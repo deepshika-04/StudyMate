@@ -1,3 +1,10 @@
+body {
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
 .App {
   text-align: center;
 }
@@ -35,4 +42,109 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 48px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(60, 60, 120, 0.12);
+  padding: 40px 32px;
+  transition: box-shadow 0.2s;
+}
+
+h1,
+h2 {
+  color: #2d3a4a;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+label {
+  font-weight: 500;
+  color: #4a5a6a;
+  margin-bottom: 8px;
+  display: block;
+}
+
+button,
+input[type="file"],
+input[type="text"],
+textarea {
+  display: block;
+  width: 100%;
+  margin: 12px 0 24px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d9e6;
+  font-size: 1rem;
+  background: #f7fafd;
+  transition: border 0.2s;
+}
+
+input[type="file"]:focus,
+input[type="text"]:focus,
+textarea:focus {
+  border: 1.5px solid #7f9cf5;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(90deg, #7f9cf5 0%, #5a67d8 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(90, 103, 216, 0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+  margin-bottom: 16px;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #5a67d8 0%, #7f9cf5 100%);
+  box-shadow: 0 4px 16px rgba(90, 103, 216, 0.16);
+}
+
+.card {
+  background: #f7fafd;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(60, 60, 120, 0.07);
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.flashcard {
+  background: #e0eafc;
+  border-left: 5px solid #7f9cf5;
+  margin-bottom: 18px;
+  padding: 16px 20px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  color: #2d3a4a;
+  box-shadow: 0 1px 4px rgba(127, 156, 245, 0.07);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #f7fafd;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d9e6;
+  border-radius: 8px;
+}
+/* Fix flashcards overflowing issue */
+/* Fix Flashcards <pre> text going out of the box */
+pre {
+  white-space: pre-wrap !important; /* wrap long lines */
+  word-wrap: break-word !important; /* break long words */
+  overflow-wrap: break-word !important;
+  font-family: inherit !important;
+  font-size: 1rem !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
 }
